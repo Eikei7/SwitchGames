@@ -11,17 +11,23 @@ A modern, responsive web application for managing your Nintendo Switch and PC ga
 
 **Automatic Artwork Fetching** - High-quality box art automatically loaded from IGDB when adding games
 
-**Smart Search** - Real-time game search with dropdown selection and instant results
+**Smart Search** - Real-time game search with dropdown selection, duplicate detection, and instant results
 
 **Collection Statistics** - Live counter showing total games in your library
 
 **Completion Tracking** - Simple toggle to mark games as completed
+
+**Release Year Display** - See when each game was released at a glance on every game card
+
+**Smart Sorting** - Sort your collection by title, release year, or completion status
 
 **Grid/List View** - Switch between grid and list view modes
 
 **Local Storage** - Your entire collection saves automatically in your browser - no account needed
 
 **Export/Import** - Backup your collection with dated JSON exports and restore anytime
+
+**API Status Feedback** - Real-time feedback on IGDB API authentication and search availability
 
 ## Live Demo
 <a href="https://games-library.frontend-erik.se/">Try it now!</a>
@@ -60,9 +66,11 @@ No installation required - your game collection saves directly in your browser.
 
 - **Remove Games:** Use the × button in the top-right corner
 
-- **Sort Collection:** Organize by title or completion status
+- **Sort Collection:** Organize by title, release year, or completion status using the sort dropdown
 
 - **Grid/List View:** Toggle between view modes
+
+- **Duplicate Detection:** Already-owned games are highlighted in search results
 
 - **Export Backup:** Download your collection with automatic date-stamping
 
